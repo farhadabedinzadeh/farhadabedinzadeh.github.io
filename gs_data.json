@@ -1,19 +1,19 @@
 {
   "scholar_id": "rAgss7MAAAAJ",
   "source": "Google Scholar",
-  "citedby": 291,
+  "citedby": 294,
   "publications": {
+    "rAgss7MAAAAJ:RHpTSmoSYBkC": {
+      "title": "Improved ADHD diagnosis using EEG connectivity and deep learning through combining Pearson correlation coefficient and phase-locking value",
+      "num_citations": 42
+    },
     "rAgss7MAAAAJ:dhFuZR0502QC": {
       "title": "Enhancing Parkinson's disease severity assessment through voice-based wavelet scattering, optimized model selection, and weighted majority voting",
       "num_citations": 42
     },
-    "rAgss7MAAAAJ:RHpTSmoSYBkC": {
-      "title": "Improved ADHD diagnosis using EEG connectivity and deep learning through combining Pearson correlation coefficient and phase-locking value",
-      "num_citations": 41
-    },
     "rAgss7MAAAAJ:TQgYirikUcIC": {
       "title": "An efficient tool for Parkinson's disease detection and severity grading based on time-frequency and fuzzy features of cumulative gait signals through improved LSTM networks",
-      "num_citations": 39
+      "num_citations": 40
     },
     "rAgss7MAAAAJ:TFP_iSt0sucC": {
       "title": "Crude oil price forecasting using K-means clustering and LSTM model enhanced by dense-sparse-dense strategy",
@@ -63,14 +63,14 @@
       "title": "A pre-processing-free mental state detection model using noisy ECG plots and deep transfer learning",
       "num_citations": 4
     },
+    "rAgss7MAAAAJ:bEWYMUwI8FkC": {
+      "title": "Voice-driven Parkinson’s detection using bidirectional long short-term memory and attention on mobile-recorded speech",
+      "num_citations": 3
+    },
     "rAgss7MAAAAJ:hC7cP41nSMkC": {
       "title": "An Efficient Approach for Breast Abnormality Detection through High-Level Features of Thermography Images",
       "num_citations": 3
-    },
-    "rAgss7MAAAAJ:bEWYMUwI8FkC": {
-      "title": "Voice-driven Parkinson’s detection using bidirectional long short-term memory and attention on mobile-recorded speech",
-      "num_citations": 2
     }
   },
-  "updated": "2026-12-07T21:58:51+00:00"
+  "updated": "2026-12-11T01:41:45+00:00"
 }
