@@ -1,7 +1,7 @@
 {
   "scholar_id": "rAgss7MAAAAJ",
   "source": "Google Scholar",
-  "citedby": 294,
+  "citedby": 295,
   "publications": {
     "rAgss7MAAAAJ:RHpTSmoSYBkC": {
       "title": "Improved ADHD diagnosis using EEG connectivity and deep learning through combining Pearson correlation coefficient and phase-locking value",
@@ -17,7 +17,7 @@
     },
     "rAgss7MAAAAJ:TFP_iSt0sucC": {
       "title": "Crude oil price forecasting using K-means clustering and LSTM model enhanced by dense-sparse-dense strategy",
-      "num_citations": 27
+      "num_citations": 28
     },
     "rAgss7MAAAAJ:9ZlFYXVOiuMC": {
       "title": "Effectiveness of learning rate in dementia severity prediction using VGG16",
@@ -72,5 +72,5 @@
       "num_citations": 3
     }
   },
-  "updated": "2026-12-11T01:41:45+00:00"
+  "updated": "2026-12-12T01:40:10+00:00"
 }
