@@ -8,7 +8,7 @@ soup=BeautifulSoup((SITE/'index.html').read_text(),'html.parser')
 for t in list(soup.select('link,meta[property^="og:"],script')):t.decompose()
 soup.title.string='Website preview · Farhad Abedinzadeh'
 robots=soup.new_tag('meta');robots['name']='robots';robots['content']='noindex,nofollow';soup.head.append(robots)
-css=soup.new_tag('style');css.string=(ROOT/'assets/css/academic.css').read_text()+'\n.preview-panel[hidden]{display:none!important}';soup.head.append(css)
+css=soup.new_tag('style');css.string=(ROOT/'assets/css/academic.css').read_text()+'\n'+(ROOT/'assets/css/editorial.css').read_text()+'\n.preview-panel[hidden]{display:none!important}';soup.head.append(css)
 main=soup.select_one('main');home=soup.new_tag('div',id='preview-home');home['class']='preview-panel'
 for item in list(main.contents):home.append(item.extract())
 main.append(home)
