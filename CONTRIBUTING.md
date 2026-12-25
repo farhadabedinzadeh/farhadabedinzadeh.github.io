@@ -11,7 +11,7 @@ The site remains a GitHub Pages-compatible Jekyll project. The portfolio pages u
 - Dated citation fallback: `_data/scholar_snapshot.yml`
 - Author, contact and SEO settings: `_config.yml`
 - Navigation: `_data/navigation.yml`
-- Styling: `assets/css/academic.css`
+- Styling: `assets/css/academic.css` and `assets/css/editorial.css`
 - Publication filters: `assets/js/academic.js`
 
 The original theme remains available for other layouts. Only the new portfolio
@@ -43,8 +43,9 @@ Run `python scripts/generate_preview.py` after the build and CV export to refres
 and includes navigation between all three pages. The preview and generator
 scripts are excluded from the published Jekyll output.
 
-Work on `site-improvements` until the owner has reviewed the preview. A merge to
-the Pages source branch publishes the changes.
+Review the `academic-editorial-redesign` branch and its standalone
+`preview/site-preview.html` before merging. A merge to the Pages source branch
+publishes the changes.
 
 ## Citation refresh
 
