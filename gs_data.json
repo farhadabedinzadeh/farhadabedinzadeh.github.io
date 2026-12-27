@@ -1,11 +1,11 @@
 {
   "scholar_id": "rAgss7MAAAAJ",
   "source": "Google Scholar",
-  "citedby": 297,
+  "citedby": 298,
   "publications": {
     "rAgss7MAAAAJ:RHpTSmoSYBkC": {
       "title": "Improved ADHD diagnosis using EEG connectivity and deep learning through combining Pearson correlation coefficient and phase-locking value",
-      "num_citations": 42
+      "num_citations": 43
     },
     "rAgss7MAAAAJ:dhFuZR0502QC": {
       "title": "Enhancing Parkinson's disease severity assessment through voice-based wavelet scattering, optimized model selection, and weighted majority voting",
@@ -19,13 +19,13 @@
       "title": "Crude oil price forecasting using K-means clustering and LSTM model enhanced by dense-sparse-dense strategy",
       "num_citations": 28
     },
-    "rAgss7MAAAAJ:L8Ckcad2t8MC": {
-      "title": "Hybrid deep transfer learning-based early diagnosis of autism spectrum disorder using scalogram representation of electroencephalography signals",
-      "num_citations": 20
-    },
     "rAgss7MAAAAJ:9ZlFYXVOiuMC": {
       "title": "Effectiveness of learning rate in dementia severity prediction using VGG16",
       "num_citations": 20
+    },
+    "rAgss7MAAAAJ:L8Ckcad2t8MC": {
+      "title": "Hybrid deep transfer learning-based early diagnosis of autism spectrum disorder using scalogram representation of electroencephalography signals",
+      "num_citations": 19
     },
     "rAgss7MAAAAJ:QIV2ME_5wuYC": {
       "title": "Potential biomarker for early detection of ADHD using phase-based brain connectivity and graph theory",
@@ -37,7 +37,7 @@
     },
     "rAgss7MAAAAJ:R3hNpaxXUhUC": {
       "title": "Simultaneous time-frequency analysis of gait signals of both legs in classifying neurodegenerative diseases",
-      "num_citations": 17
+      "num_citations": 18
     },
     "rAgss7MAAAAJ:HDshCWvjkbEC": {
       "title": "Deep Learning-Based Brain Tumor Segmentation in MRI Images: A MobileNetV2-DeepLabV3 Approach.",
@@ -72,5 +72,5 @@
       "num_citations": 3
     }
   },
-  "updated": "2026-12-25T15:50:20+00:00"
+  "updated": "2026-12-27T15:28:07+00:00"
 }
