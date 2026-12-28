@@ -1,20 +1,31 @@
 ---
-layout: academic
+layout: site
 permalink: /publications/
 title: Publications
 description: "Publications by Farhad Abedinzadeh in medical imaging, computational neuroscience, neurodevelopmental and neurodegenerative disorders, biomedical signals and machine learning."
 ---
-<section class="container page-intro"><p class="eyebrow">Research output</p><h1>Publications<span class="name-period">.</span></h1><p class="intro-text">Journal articles and conference papers, grouped by research area.</p><div class="intro-actions"><a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar ↗</a><a class="text-link" href="{{ site.author.orcid }}">ORCID ↗</a></div></section>
-<section class="container publication-list" aria-label="Published papers">
-  {% include research-stats.html %}
-  <div class="publication-tools" hidden>
-    <div class="filter-row"><span class="filter-label">Research area</span><div class="filter-buttons" role="group" aria-label="Filter by research area"><button type="button" data-filter="all" aria-pressed="true">All topics</button>{% for area in site.data.research_areas %}<button type="button" data-filter="{{ area.title | escape }}" aria-pressed="false">{{ area.title }}</button>{% endfor %}</div></div>
-    <div class="filter-row"><span class="filter-label">Publication type</span><div class="filter-buttons" role="group" aria-label="Filter by publication type"><button type="button" data-type-filter="all" aria-pressed="true">All types</button><button type="button" data-type-filter="Journal article" aria-pressed="false">Journal articles</button><button type="button" data-type-filter="Conference paper" aria-pressed="false">Conference papers</button></div></div>
-    <p class="result-count" aria-live="polite" aria-atomic="true"></p>
+{% assign journals = site.data.publications | where: 'type', 'Journal article' %}{% assign conferences = site.data.publications | where: 'type', 'Conference paper' %}
+<header class="wrap page-head">
+  <h1>Publications</h1>
+  <p class="page-lede" data-scholar-stats data-scholar-id="{{ site.data.scholar_snapshot.scholar_id }}" data-snapshot-date="{{ site.data.scholar_snapshot.updated }}" data-stats-url="https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json">{{ journals.size }} journal articles and {{ conferences.size }} conference papers, cited <a href="{{ site.author.googlescholar }}"><span data-citation-count>{{ site.data.scholar_snapshot.citedby }}</span> times on Google Scholar</a> as of <span data-citation-date>{{ site.data.scholar_snapshot.updated | date: '%-d %B %Y' }}</span>.</p>
+</header>
+{% include fovea-rule.svg %}
+
+<section class="wrap section" id="selected" aria-labelledby="selected-title">
+  <div class="section-head"><h2 id="selected-title">Selected</h2></div>
+  {% assign selected = site.data.publications | where: 'selected', true | sort: 'selected_order' %}
+  <div class="selected-papers">{% for paper in selected %}{% include paper.html heading='h3' feature=true %}{% endfor %}</div>
+</section>
+
+<section class="wrap section" id="all" aria-labelledby="all-title">
+  <div class="section-head"><h2 id="all-title">Complete list</h2></div>
+  <div class="filters" hidden>
+    <div class="filter" role="group" aria-labelledby="filter-topic"><span id="filter-topic">Topic</span><div><button type="button" data-filter="topic" data-value="all" aria-pressed="true">All</button>{% for area in site.data.research_areas %}<button type="button" data-filter="topic" data-value="{{ area.title | escape }}" aria-pressed="false">{{ area.title }}</button>{% endfor %}</div></div>
+    <div class="filter" role="group" aria-labelledby="filter-type"><span id="filter-type">Type</span><div><button type="button" data-filter="type" data-value="all" aria-pressed="true">All</button><button type="button" data-filter="type" data-value="Journal article" aria-pressed="false">Journal articles</button><button type="button" data-filter="type" data-value="Conference paper" aria-pressed="false">Conference papers</button></div></div>
+    <p class="filter-status" role="status"></p>
   </div>
-  {% for area in site.data.research_areas %}{% assign papers = site.data.publications | where: 'topic', area.title | sort: 'year' | reverse %}
-  <div class="publication-group" data-publication-group><h2 class="publication-group-title">{{ area.title }}</h2>{% if area.description %}<p class="publication-group-description">{{ area.description }}</p>{% endif %}{% for paper in papers %}{% include publication-card.html %}{% endfor %}</div>
-  {% endfor %}
-  <p class="publication-empty" hidden>No publications match these filters.</p>
-  <p class="section-note">For the latest citation information and new work, visit <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
+  <div class="bibliography">
+    {% assign ordered = site.data.publications %}{% assign last_year = 0 %}{% for paper in ordered %}{% if paper.year != last_year %}{% if last_year != 0 %}</div></section>{% endif %}<section class="year" data-year><h3>{{ paper.year }}</h3><div>{% assign last_year = paper.year %}{% endif %}{% include paper.html heading='h4' show_topic=true %}{% endfor %}</div></section>
+  </div>
+  <p class="filter-empty" hidden>No publications match both filters.</p>
 </section>

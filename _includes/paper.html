@@ -1,0 +1,7 @@
+{% assign level = include.heading | default: 'h3' %}<article class="publication{% if include.feature %} publication-feature{% endif %}" data-topic="{{ paper.topic | escape }}" data-type="{{ paper.type | escape }}">
+  <{{ level }} class="paper-title"><a href="{{ paper.url }}">{{ paper.title }}</a></{{ level }}>
+  <div class="authors">{{ paper.authors | markdownify }}</div>
+  <p class="paper-meta"><cite>{{ paper.venue }}</cite>{% if paper.volume %}, {{ paper.volume }}{% if paper.issue %}({{ paper.issue }}){% endif %}{% endif %}{% if paper.pages %}, {{ paper.pages }}{% endif %} ({{ paper.year }}).{% if include.show_topic %} {{ paper.type }}.{% endif %}</p>
+  {% if include.feature %}<p class="paper-summary">{{ paper.summary }}</p>{% endif %}
+  <p class="paper-links">{% if paper.url contains 'doi.org' %}<a href="{{ paper.url }}">doi:{{ paper.url | remove: 'https://doi.org/' }}</a>{% else %}<a href="{{ paper.url }}">Read at publisher</a>{% endif %}{% if paper.code_url %} <a href="{{ paper.code_url }}">Code on GitHub</a>{% endif %}{% if include.show_topic %} <span class="paper-topic">{{ paper.topic }}</span>{% endif %}</p>
+</article>

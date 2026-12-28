@@ -1,0 +1,84 @@
+# The academic CV, in one place. The home, research and CV pages all read from here.
+# Source: Farhad_Abedinzadeh_CV.pdf, December 2026.
+interests:
+  - Interpretable AI
+  - Multimodal machine learning
+  - Longitudinal modelling
+  - Retinal imaging and OCT/OCTA
+  - Ocular biometry
+  - Paediatric ophthalmology
+
+education:
+  - title: PhD in Bioengineering
+    role: Postgraduate Researcher
+    place: Durham University, Durham, UK
+    dates: 2026–Present
+    label: Research
+    text: Interpretable AI for early prediction of childhood myopia using longitudinal multimodal retinal imaging and biometric data.
+  - title: MS in Biomedical Engineering
+    place: Islamic Azad University, Mashhad, Iran
+    dates: 2021–2023
+    grade: GPA 17.40/20
+    label: Thesis
+    text: Detection of ADHD Using Phase-Based Brain Connectivity and Graph Theory
+  - title: BS in Biomedical Engineering
+    place: Sadjad University of Technology, Mashhad, Iran
+    dates: 2015–2020
+    label: Thesis
+    text: Brain Tumor Detection Using Image Processing and Artificial Neural Networks
+
+awards:
+  - title: EPSRC Doctoral Landscape Award
+    text: Durham University
+    dates: 2026
+  - title: Ranked second among Biomedical Engineering master’s students
+    text: Islamic Azad University, Mashhad
+    dates: 2022
+  - title: Finalist among 100 teams
+    text: Intelligent wearable ring for epileptic seizure prediction using HRV signals
+    dates: 2021
+
+experience:
+  - title: Research Assistant and Lab Manager
+    place: Islamic Azad University, Mashhad, Iran
+    dates: Oct 2021–Aug 2026
+    points:
+      - Conducted multimodal brain connectivity research across neurological diseases under Dr. Seyyed Abed Hosseini.
+  - title: Freelance Programmer and Research Supervisor
+    dates: Jan 2022–Aug 2026
+    points:
+      - Developed biomedical engineering applications in MATLAB and Python.
+      - Supervised undergraduate and master’s thesis projects in research methodology, programming and data analysis.
+  - title: Venture Capital Analyst, Medical Devices
+    place: Razavi HighTech Industries, Mashhad, Iran
+    dates: Feb 2024–Aug 2026
+
+teaching:
+  - title: Teaching Assistant, AI and Deep Learning
+    place: Durham University, Durham, UK
+    dates: Oct 2026–Dec 2026
+    points:
+      - Supported practical Python learning activities and prepared teaching notebooks.
+  - title: Teaching Induction
+    place: Durham Centre for Academic Development (DCAD), Durham University
+    dates: Oct 2026
+    points:
+      - Completed Seminars and Tutorials, Assessment Skills, and Laboratory Teaching and Science Tutorials.
+  - title: Workshop Instructor, EEG Signal Processing
+    place: National Brain Mapping Laboratory, Mashhad, Iran
+    dates: May 2024
+  - title: Course Instructor, Project-Oriented Biomedical Image and Signal Processing Using MATLAB
+    dates: Jul 2022–Oct 2022
+    points:
+      - Covered Fourier transforms, wavelets, pattern recognition and introductory machine and deep learning.
+      - Designed lectures; supervised practical sessions and student projects re-simulating scientific papers.
+
+skills:
+  - title: Programming and software
+    text: MATLAB, Python, PyTorch, TensorFlow/Keras, scikit-learn, MNE, Git, LaTeX
+  - title: Technical
+    text: OCT/OCTA, retinal image analysis, EEG, EMG, MRI, time-frequency analysis, brain connectivity
+  - title: Transferable
+    text: Independent research, analytical thinking, teaching, collaboration
+  - title: Languages
+    text: Persian (native), English (C2)

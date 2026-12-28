@@ -1,25 +1,27 @@
 # Updating the academic website
 
-The site remains a GitHub Pages-compatible Jekyll project. The portfolio pages use
-`_layouts/academic.html`, with dependency-free styling and JavaScript.
+The site is a GitHub Pages-compatible Jekyll project with no JavaScript or CSS
+dependencies. All pages use `_layouts/site.html`.
 
-- Homepage: `_pages/about.html`
-- Complete publications page: `_pages/publications.html`
-- Online CV: `_pages/cv.html`
-- Publication metadata, type and selected-paper flags: `_data/publications.yml`
-- Topic groups: `_data/research_areas.yml`
-- Dated citation fallback: `_data/scholar_snapshot.yml`
-- Author, contact and SEO settings: `_config.yml`
-- Navigation: `_data/navigation.yml`
-- Styling: `assets/css/academic.css`
-- Publication filters: `assets/js/academic.js`
+| To change | Edit |
+| --- | --- |
+| Home, research, publications, software, CV | `_pages/` |
+| Publications, topics, selected papers | `_data/publications.yml`, `_data/research_areas.yml` |
+| Education, awards, experience, teaching, skills, interests | `_data/cv.yml` (feeds the home, research and CV pages) |
+| Peer review (only journals with a `since` date are shown) | `_data/peer_review.yml` |
+| Software text, repository, notebook, documentation and demo links | `_data/software.yml` |
+| Names and descriptions of the retinal layers | `_data/retinal_layers.yml` |
+| Navigation | `_data/navigation.yml` |
+| Contact details | `_config.yml` and the footer in `_layouts/site.html` |
+| Styling (tokens are at the top) | `assets/css/site.css` |
+| Layer figure, filters, citation count | `assets/js/site.js` |
 
-The original theme remains available for other layouts. Only the new portfolio
-layout is loaded on these pages, so it does not load the original jQuery,
-slideshow or citation-counter scripts. Image originals remain in the repository;
-the portrait uses a smaller WebP derivative under `images/optimized/`.
-Publication lists are text-only, grouped by subject, with journal/conference labels.
-The existing Google Analytics and search verification settings are retained.
+The OCT scan comes from the public eyepydata sample volume (MIT), through the example figures
+of Spectralis-vol-analyzer; `scripts/draw_scan.py` rebuilds it. The small drawings on the
+research page are schematics from `scripts/draw_retina.py`. Neither contains private data. Never commit scans, study data or model weights here.
+Fonts are self-hosted in `assets/fonts/site/` under the SIL Open Font License.
+Files from the earlier theme (`_sass/`, `assets/css/academic.css`, `_layouts/academic.html`
+and similar) are kept but no longer used by any page.
 
 ## Check locally
 
@@ -29,22 +31,22 @@ bundle exec jekyll build --safe
 bundle exec jekyll serve
 ```
 
+Without Ruby, `python scripts/build_local.py` renders the same pages for review.
+Run the Jekyll build before publishing, because GitHub Pages uses Jekyll.
+
+`python scripts/generate_preview.py` then packs the built site into
+`preview/site-preview.html`, one file that opens in any browser. The `preview` and
+`scripts` folders are excluded from the published site.
+
 Keep publication titles, author order and links grounded in bibliographic sources.
-Do not infer publication status or the end dates of appointments. The CV uses
-joining dates for older roles where an end date has not been confirmed.
+Do not infer publication status or the end dates of appointments.
 
-After changing the online CV, build the site, then run `python scripts/generate_cv.py`
-to regenerate `files/cv/Farhad-Abedinzadeh-CV.pdf` from the built CV page. The script
-requires `beautifulsoup4` and `reportlab` in a Python virtual environment. Check
-every exported PDF page before committing. The online CV also has A4 print styles.
+The download at `files/cv/Farhad_Abedinzadeh_CV.pdf` is a web copy of the LaTeX CV without the
+phone number and the referees' contact details. Replace it when the CV changes, and remove those
+details first. `scripts/generate_cv.py` can instead build a PDF from the online CV; it writes the
+older `files/cv/Farhad-Abedinzadeh-CV.pdf`, which no page links to now.
 
-Run `python scripts/generate_preview.py` after the build and CV export to refresh
-`preview/site-preview.html`. That review copy embeds styles, images and the PDF,
-and includes navigation between all three pages. The preview and generator
-scripts are excluded from the published Jekyll output.
-
-Work on `site-improvements` until the owner has reviewed the preview. A merge to
-the Pages source branch publishes the changes.
+A merge to the Pages source branch publishes the changes.
 
 ## Citation refresh
 
