@@ -1,0 +1,24 @@
+# Content for /software/. Leave a URL blank until it is public: the page shows a link
+# (or the live demo) only when a value is present.
+analyzer:
+  name: Spectralis VOL Analyzer
+  repository_url: https://github.com/farhadabedinzadeh/Spectralis-vol-analyzer
+  notebook_url: https://colab.research.google.com/github/farhadabedinzadeh/Spectralis-vol-analyzer/blob/main/notebooks/Spectralis_VOL_Public_Sample_Colab.ipynb
+  capabilities:
+    - title: Read the file
+      text: Loads Heidelberg SPECTRALIS .vol volumes with EyePy, reports what each one contains, and exports B-scans and metadata.
+    - title: Check the geometry
+      text: Works out the physical scan size and compares stored B-scan positions with the spacing in the file header.
+    - title: Check the layers
+      text: Reports how much of each retinal boundary is segmented and draws the boundaries over the scan for review.
+    - title: Map thickness
+      text: Calculates retinal thickness from the inner limiting membrane to Bruch’s membrane, and shows it on the near-infrared image.
+    - title: Find the fovea
+      text: Takes the minimum of the smoothed thickness map as the candidate, and warns when the pit is weak.
+    - title: Measure by region
+      text: Reports thickness in the nine ETDRS sectors, with the share of each sector that holds valid data.
+toolkit:
+  name: OCT Toolkit
+  repository_url:
+  documentation_url:
+  demo_url:

@@ -1,0 +1,60 @@
+---
+layout: site
+permalink: /software/
+title: Research software
+description: "Research software by Farhad Abedinzadeh: Spectralis VOL Analyzer, an open-source Python pipeline for Heidelberg SPECTRALIS OCT files, and OCT Toolkit, in development."
+---
+{% assign analyzer = site.data.software.analyzer %}{% assign toolkit = site.data.software.toolkit %}
+<header class="wrap page-head">
+  <h1>Research software</h1>
+  <p class="page-lede">Tools for retinal analysis and quality control.</p>
+</header>
+
+<section class="layers-explorer" id="layers" aria-labelledby="layers-title" data-layers>
+  <div class="wrap"><h2 id="layers-title">Eight layers in one scan</h2>
+  <p>Thickness is only as good as the boundaries it is measured from. Choose a layer to see where it lies.</p></div>
+  <div class="layers-stage">{% include oct-layers.svg %}</div>
+  <div class="wrap">
+    <ul class="layer-list">{% for layer in site.data.retinal_layers %}
+      <li><button type="button" data-select="{{ layer.key }}" aria-pressed="false">{{ layer.name }}</button><p>{{ layer.text }}</p></li>{% endfor %}
+    </ul>
+    <p class="layers-note">Real B-scan of a healthy left eye from the public <a href="https://github.com/MedVisBonn/eyepydata">eyepydata</a> sample volume, stretched sideways to fit. Boundaries are traced from the automatic segmentation as plotted by {{ analyzer.name }}.</p>
+  </div>
+</section>
+
+<section class="wrap section split" id="analyzer" aria-labelledby="analyzer-title">
+  <div class="tool-intro">
+    <h2 id="analyzer-title">{{ analyzer.name }}</h2>
+    <p>An open-source Python pipeline for exploring Heidelberg SPECTRALIS .vol files. It is meant as a transparent starting point for OCT research, including studies of macular thickness, longitudinal imaging and myopia.</p>
+    <p class="actions"><a class="button button-ink" href="{{ analyzer.repository_url }}">Code on GitHub</a> <a class="more" href="{{ analyzer.notebook_url }}">Run the notebook in Colab</a></p>
+  </div>
+  <dl class="capabilities">{% for item in analyzer.capabilities %}
+    <div><dt>{{ item.title }}</dt><dd>{{ item.text }}</dd></div>{% endfor %}
+  </dl>
+</section>
+
+<section class="wrap section outputs" aria-labelledby="outputs-title">
+  <h2 id="outputs-title">What it produces</h2>
+  <div class="output-grid">
+    <figure><img src="{{ '/images/optimized/sva-fovea-bscan.webp' | relative_url }}" alt="B-scan through the detected fovea with its inner and outer boundaries drawn, above a plot of retinal thickness that dips from about 350 to 205 micrometres at the pit." width="1600" height="1042" loading="lazy"><figcaption>The B-scan through the detected fovea, with the thickness profile it was found from.</figcaption></figure>
+    <figure><img src="{{ '/images/optimized/sva-thickness-nir.webp' | relative_url }}" alt="Retinal thickness map laid over a near-infrared image of the macula, thinnest at the marked fovea." width="1000" height="871" loading="lazy"><figcaption>Retinal thickness placed on the near-infrared image of the same eye.</figcaption></figure>
+  </div>
+  <p class="output-note">Unedited output from the public healthy-eye sample. These are demonstrations, not clinically validated measurements.</p>
+</section>
+
+<section class="wrap section split" id="toolkit" aria-labelledby="toolkit-title">
+  <div class="tool-intro">
+    <h2 id="toolkit-title">{{ toolkit.name }}</h2>
+    <p>A toolkit I am developing for OCT analysis, segmentation, visualisation and quality control.</p>
+    {% if toolkit.repository_url or toolkit.documentation_url %}<p class="actions-light">{% if toolkit.repository_url %}<a class="more" href="{{ toolkit.repository_url }}">Source code</a> {% endif %}{% if toolkit.documentation_url %}<a class="more" href="{{ toolkit.documentation_url }}">Documentation</a>{% endif %}</p>{% else %}<p>The source code and documentation are not public yet.</p>{% endif %}
+  </div>
+  <div id="demo">{% if toolkit.demo_url %}<p><a class="button button-ink" href="{{ toolkit.demo_url }}">Open the demo</a></p>{% else %}<div class="demo-reserved">
+    <h3>Interactive demo: planned, not available yet</h3>
+    <p>This space is reserved for a browser demo that would run on a separate server. This website holds no research data, private patient scans or model weights.</p>
+  </div>{% endif %}</div>
+</section>
+
+<section class="wrap section split" aria-labelledby="related-title">
+  <h2 id="related-title">Published toolbox</h2>
+  <div class="selected-papers single">{% assign tools = site.data.publications | where: 'id', 'paper-16' %}{% for paper in tools %}{% include paper.html heading='h3' feature=true %}{% endfor %}</div>
+</section>

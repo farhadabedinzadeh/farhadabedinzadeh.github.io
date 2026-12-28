@@ -1,0 +1,62 @@
+---
+layout: site
+permalink: /research/
+title: Research
+description: "PhD research by Farhad Abedinzadeh at Durham University: interpretable AI for early prediction of childhood myopia from longitudinal retinal imaging and ocular biometry."
+---
+<header class="wrap page-head">
+  <h1>Research</h1>
+  <p class="page-lede">Interpretable AI for early prediction of childhood myopia, using longitudinal multimodal retinal imaging and biometric data.</p>
+</header>
+{% include fovea-rule.svg %}
+
+<section class="wrap section" aria-labelledby="fit-title">
+  <div class="section-head"><h2 id="fit-title">Four parts of one question</h2></div>
+  <div class="evidence">
+    <div class="evidence-steps">
+      <section data-step="imaging"><h3>Retinal imaging shows structure</h3><p>Optical coherence tomography (OCT) shows the layers of the retina in depth. OCT angiography (OCTA) and en face imaging add its blood vessels and the view from the front.</p></section>
+      <section data-step="biometry"><h3>Ocular measurements give scale</h3><p>In myopia the eye is usually too long for its optics. Axial length and corneal measurements describe that growth directly, and put each image in context.</p></section>
+      <section data-step="time"><h3>Repeated visits show change</h3><p>A single visit cannot separate an eye that is changing from one that simply looks that way. Longitudinal data follows the same eye, so each child is compared with their own earlier visits.</p></section>
+      <section data-step="prediction"><h3>Interpretable prediction shows its reasons</h3><p>A model reads images, measurements and time together. It should also show which of them shaped its answer, so that the explanation can be assessed against clinical knowledge.</p></section>
+    </div>
+    <figure class="evidence-figure" data-evidence>
+      <div class="visits" role="img" aria-label="Schematic of one eye at three visits. Each visit has a retinal scan and an axial length measurement. All three feed one model, which gives a prediction and points back to the inputs behind it.">
+        <div class="visit-row visit-heads"><span>Visit 1</span><span>Visit 2</span><span>Visit 3</span></div>
+        <p class="row-label">Retinal imaging</p>
+        <div class="visit-row row-imaging"><div>{% include visit-1.svg %}</div><div>{% include visit-2.svg %}</div><div>{% include visit-3.svg %}</div></div>
+        <p class="row-label">Axial length</p>
+        <div class="visit-row row-biometry">
+          <div>{% include eye-1.svg %}</div>
+          <div>{% include eye-2.svg %}</div>
+          <div>{% include eye-3.svg %}</div>
+        </div>
+        <div class="row-time"><span>Time</span></div>
+        <div class="row-prediction"><p><strong>Prediction</strong> Is this eye likely to become myopic?</p><p><strong>Explanation</strong> Which inputs, at which visit, led to that answer?</p></div>
+      </div>
+      <figcaption>Schematic with exaggerated differences. The yellow marks are an example of what an explanation could point to. They are not findings.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap section split" aria-labelledby="interests-title">
+  <h2 id="interests-title">Research interests</h2>
+  <ul class="interests">{% for item in site.data.cv.interests %}
+    <li>{{ item }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="wrap section" id="earlier" aria-labelledby="earlier-title">
+  <div class="section-head"><h2 id="earlier-title">Earlier research</h2></div>
+  <p class="section-intro">My previous research covered computational neuroscience, biomedical signals and medical images, using AI to develop prototype computer-aided diagnosis systems. The published work falls into five areas.</p>
+  <div class="threads">
+    {% for area in site.data.research_areas %}{% assign area_papers = site.data.publications | where: 'topic', area.title %}
+    <section class="thread">
+      <h3>{{ area.title }}</h3>
+      <div>
+        {% if area.description %}<p>{{ area.description }}</p>{% endif %}
+        <ul>{% for paper in area_papers limit: 3 %}<li><a href="{{ paper.url }}">{{ paper.title }}</a> <span>{{ paper.year }}</span></li>{% endfor %}</ul>
+        {% if area_papers.size > 3 %}<p><a class="more" href="{{ '/publications/' | relative_url }}?topic={{ area.title | url_encode }}">All {{ area_papers.size }} papers in this area</a></p>{% endif %}
+      </div>
+    </section>{% endfor %}
+  </div>
+</section>

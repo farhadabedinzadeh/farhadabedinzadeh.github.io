@@ -1,0 +1,25 @@
+# Layer keys match data-layer in _includes/oct-layers.svg (scripts/draw_scan.py).
+- key: rnfl
+  name: Retinal nerve fibre layer
+  text: Ganglion cell axons on their way to the optic nerve.
+- key: gcipl
+  name: Ganglion cell and inner plexiform layers
+  text: Ganglion cell bodies and their dendrites. Absent at the very centre of the fovea.
+- key: inl
+  name: Inner nuclear layer
+  text: Cell bodies of the bipolar, horizontal and amacrine cells.
+- key: opl
+  name: Outer plexiform layer
+  text: Synapses between the photoreceptors and the cells above them.
+- key: onl
+  name: Outer nuclear layer
+  text: Photoreceptor cell bodies. Thickest at the fovea.
+- key: is
+  name: Photoreceptor inner segments
+  text: The part of each photoreceptor that supplies its energy.
+- key: os
+  name: Photoreceptor outer segments
+  text: The light-sensitive part of each photoreceptor.
+- key: rpe
+  name: Retinal pigment epithelium
+  text: A single layer of cells that supports the photoreceptors.
