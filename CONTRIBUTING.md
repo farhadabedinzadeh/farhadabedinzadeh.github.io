@@ -43,8 +43,8 @@ Do not infer publication status or the end dates of appointments.
 
 The download at `files/cv/Farhad_Abedinzadeh_CV.pdf` is a web copy of the LaTeX CV without the
 phone number and the referees' contact details. Replace it when the CV changes, and remove those
-details first. `scripts/generate_cv.py` can instead build a PDF from the online CV; it writes the
-older `files/cv/Farhad-Abedinzadeh-CV.pdf`, which no page links to now.
+details first. `scripts/generate_cv.py` can instead build a PDF from the online CV; it writes
+`preview/online-cv.pdf`, which is not published.
 
 A merge to the Pages source branch publishes the changes.
 

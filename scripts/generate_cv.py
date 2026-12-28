@@ -16,7 +16,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogethe
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = "https://farhadabedinzadeh.github.io"
-OUT = ROOT / "files/cv/Farhad-Abedinzadeh-CV.pdf"
+OUT = ROOT / "preview/online-cv.pdf"  # not published
 soup = BeautifulSoup((ROOT / "_site/cv/index.html").read_text(), "html.parser")
 font_dir = Path("/usr/share/fonts/truetype/dejavu")
 for name, filename in [("CV", "DejaVuSans.ttf"), ("CV-Bold", "DejaVuSans-Bold.ttf")]:
