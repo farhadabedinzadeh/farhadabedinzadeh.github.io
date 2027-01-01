@@ -1,11 +1,11 @@
 {
   "scholar_id": "rAgss7MAAAAJ",
   "source": "Google Scholar",
-  "citedby": 298,
+  "citedby": 301,
   "publications": {
     "rAgss7MAAAAJ:RHpTSmoSYBkC": {
       "title": "Improved ADHD diagnosis using EEG connectivity and deep learning through combining Pearson correlation coefficient and phase-locking value",
-      "num_citations": 43
+      "num_citations": 44
     },
     "rAgss7MAAAAJ:dhFuZR0502QC": {
       "title": "Enhancing Parkinson's disease severity assessment through voice-based wavelet scattering, optimized model selection, and weighted majority voting",
@@ -17,15 +17,15 @@
     },
     "rAgss7MAAAAJ:TFP_iSt0sucC": {
       "title": "Crude oil price forecasting using K-means clustering and LSTM model enhanced by dense-sparse-dense strategy",
-      "num_citations": 28
+      "num_citations": 29
+    },
+    "rAgss7MAAAAJ:L8Ckcad2t8MC": {
+      "title": "Hybrid deep transfer learning-based early diagnosis of autism spectrum disorder using scalogram representation of electroencephalography signals",
+      "num_citations": 20
     },
     "rAgss7MAAAAJ:9ZlFYXVOiuMC": {
       "title": "Effectiveness of learning rate in dementia severity prediction using VGG16",
       "num_citations": 20
-    },
-    "rAgss7MAAAAJ:L8Ckcad2t8MC": {
-      "title": "Hybrid deep transfer learning-based early diagnosis of autism spectrum disorder using scalogram representation of electroencephalography signals",
-      "num_citations": 19
     },
     "rAgss7MAAAAJ:QIV2ME_5wuYC": {
       "title": "Potential biomarker for early detection of ADHD using phase-based brain connectivity and graph theory",
@@ -72,5 +72,5 @@
       "num_citations": 3
     }
   },
-  "updated": "2026-12-27T15:28:07+00:00"
+  "updated": "2027-01-01T16:48:54+00:00"
 }
